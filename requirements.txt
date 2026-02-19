@@ -1,0 +1,7 @@
+transformers
+datasets
+evaluate
+accelerate
+torch
+scikit-learn
+huggingface_hub
